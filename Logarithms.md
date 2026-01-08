@@ -16,4 +16,4 @@
 ### Power Law 乘方
 ![PWR](https://s3.bmp.ovh/imgs/2026/01/08/798d2b9e5063a287.png)
 
-**For lorgarithmatic functions, see [here](url)**
+**For lorgarithmatic functions, see [here](https://github.com/David5724/Review-Help/wiki/Logarithmatic-Functions-%E2%80%90-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0)**
