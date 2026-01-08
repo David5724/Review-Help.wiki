@@ -15,3 +15,5 @@
 ![QUOT](https://s3.bmp.ovh/imgs/2026/01/08/7ffc16a598085d4f.png)
 ### Power Law 乘方
 ![PWR](https://s3.bmp.ovh/imgs/2026/01/08/798d2b9e5063a287.png)
+
+**For lorgarithmatic functions, see [here](url)**
