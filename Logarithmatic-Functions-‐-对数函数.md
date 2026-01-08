@@ -10,7 +10,7 @@
 - h：横向向右平移
 - k：纵向向上平移
 
-y=a\log_{c}\left(b\left(x-h\right)\right)+k
+`y=a\log_{c}\left(b\left(x-h\right)\right)+k`
 
 返回[对数](https://github.com/David5724/Review-Help/wiki/Logarithms)
 Return to [logarithms](https://github.com/David5724/Review-Help/wiki/Logarithms)
