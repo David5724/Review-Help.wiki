@@ -10,5 +10,5 @@
 - h：横向向右平移
 - k：纵向向上平移
 
-返回[对数](url)
-Return to [logarithms](url)
+返回[对数](https://github.com/David5724/Review-Help/wiki/Logarithms)
+Return to [logarithms](https://github.com/David5724/Review-Help/wiki/Logarithms)
