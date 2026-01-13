@@ -1,1 +1,1 @@
-* [Simple Harmonious Motion - 简谐运动](url)
+* [Simple Harmonious Motion - 简谐运动](https://github.com/David5724/Review-Help/wiki/Simple-Harmonious-Motion-%E2%80%90-%E7%AE%80%E8%B0%90%E8%BF%90%E5%8A%A8)
