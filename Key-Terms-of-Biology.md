@@ -5,16 +5,28 @@
     - 细胞核
   - Nucleous
     - 核仁
+    - Produces ribosomes
   - Cytoplasm
     - 细胞质
+  - Chromatin
+    - 染色质
+    - Folds into chromosomes during mitosis and miosis
   - Endoplasmic Riticulum (ER)
     - 内质网
+    - sER, 光面内质网 - has ribosomes
+    - rER, 粗面内质网
+  - Ribosome
+    - 核糖体
+    - Produces proteins
   - vesicle
     - 囊泡
+    - Transports substances
   - Golgi body
     - 高尔基体
+    - Process proteins
   - Mitochondria
     - 线粒体
+    - Creates ATP
   - Vacuole
     - 液泡
   - Cytoskeleton
@@ -25,9 +37,13 @@
     - 细胞壁
   - Flagella
     - 鞭毛
+    - Propelles the cell
   - Cillia
     - 纤毛
-
+  - Eukaryotic cell
+    - 真核细胞
+  - Prokaryotic cell
+    - 原核细胞
 # Biochemistry
   - ATP
     - AdenosineTriphosphate, 腺苷三磷酸
