@@ -1,1 +1,1 @@
-- [Key Terms - 关键词汇](url)
+- [Key Terms - 关键词汇](https://github.com/David5724/Review-Help/wiki/Key-Terms-of-Biology)
