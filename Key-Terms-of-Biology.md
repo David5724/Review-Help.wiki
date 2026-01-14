@@ -1,0 +1,34 @@
+# Cells and organilles
+  - Cell membrane
+    - 细胞膜
+  - Nucleus
+    - 细胞核
+  - Nucleous
+    - 核仁
+  - Cytoplasm
+    - 细胞质
+  - Endoplasmic Riticulum (ER)
+    - 内质网
+  - vesicle
+    - 囊泡
+  - Golgi body
+    - 高尔基体
+  - Mitochondria
+    - 线粒体
+  - Vacuole
+    - 液泡
+  - Cytoskeleton
+    - 细胞骨架
+  - Chloroplast
+    - 叶绿体
+  - Cell wall
+    - 细胞壁
+  - Flagella
+    - 鞭毛
+  - Cillia
+    - 纤毛
+
+# Biochemistry
+  - ATP
+    - AdenosineTriphosphate, 腺苷三磷酸
+    - stores energy
