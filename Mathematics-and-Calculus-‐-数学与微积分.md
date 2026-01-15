@@ -9,5 +9,8 @@
 > [!CAUTION]
 > Reading the following could result in serious mental damage, Proceed with caution.
 - [1 Prerequisites - 预备](https://github.com/David5724/Review-Help/wiki/1.1-Lines)
+<details>
+<summary>2 Limits and Continuity - 极限与连续性</summary>
+<a href='https://github.com/David5724/Review-Help/wiki/Limits-and-Continuity'>- 2 Limits and Continuity - 极限与连续性</a>
 
-- [2 Limits and Continuity - 极限与连续性](https://github.com/David5724/Review-Help/wiki/Limits-and-Continuity)
+</details>
