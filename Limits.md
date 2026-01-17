@@ -13,7 +13,7 @@
 ### Sum rule
   - $\lim_{x \to c}(f(x)+g(x))=L+M$
 ### Difference rule
-  - $\lim_{x \to c}(f(x)+g(x))=L+M$
+  - $\lim_{x \to c}(f(x)-g(x))=L+M$
 ### Product rule
   - $\lim_{x \to c}(f(x)\cdot g(x))=L\cdot M$
 ### Constant multiple rule
