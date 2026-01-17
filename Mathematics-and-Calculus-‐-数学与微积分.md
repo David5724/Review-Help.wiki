@@ -11,6 +11,7 @@
 - [1 Prerequisites - 预备](https://github.com/David5724/Review-Help/wiki/1.1-Lines)
 <details>
 <summary>2 Limits and Continuity - 极限与连续性</summary>
-<a href='https://github.com/David5724/Review-Help/wiki/Limits-and-Continuity'>- 2 Limits and Continuity - 极限与连续性</a>
+<a href='https://github.com/David5724/Review-Help/wiki/Limits'>- 2.1 Rates of Change and Limits - 变化率与极限</a>
+<a href='https://github.com/David5724/Review-Help/wiki/Limits'>- 2.2 Limits Involving Infinity - 包含无穷的极限</a>
 
 </details>
