@@ -9,7 +9,21 @@
   - $\lim_{x \to -\infty} x^{2}=\infty$ 
   - $\lim_{x \to \infty} \frac{1}{x} =0$
   > [!TIP]
-  > 即：偶函数 $x\to \infty$ 时两侧同号，奇函数两侧异号
+  > 即：偶函数 $x\to \pm\infty$ 时两侧同号，奇函数两侧异号
+
+  - Given $\lim_{x \to \pm\infty}f(x) = L$ and $\lim_{x \to \pm\infty}g(x) = M$
+### Sum rule
+  - $\lim_{x \to \pm\infty}(f(x)+g(x))=L+M$
+### Difference rule
+  - $\lim_{x \to \pm\infty}(f(x)-g(x))=L+M$
+### Product rule
+  - $\lim_{x \to \pm\infty}(f(x)\cdot g(x))=L\cdot M$
+### Constant multiple rule
+  - $\lim_{x \to \pm\infty}(K\cdot f(x))=k\cdot L$
+### Quuotient rule
+  - $\lim_{x \to \pm\infty} \frac{f(x)}{g(x)} =\frac{L}{M} $
+### Power rule
+  - $\lim_{x \to \pm\infty} (f(x))^{\frac{r}{s}}=L^{\frac{r}{s}}$
 # Significant Term
   - The term with highest power is the significant term.
   - **在 $x\to -\infty$ 时，significant term 可直接代表整个多项式**
